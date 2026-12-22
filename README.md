@@ -16,7 +16,7 @@ rcsync finds project folders on your computer, shows which ones have changed, an
 
 Local files are authoritative. Push runs without confirmation and makes the remote match your local folder, including deleting remote files that no longer exist locally. Pull, Bi-Sync and Delete each ask you to type a confirmation word (`pull`, `bisync`, `delete`), and Delete removes only the local copy.
 
-The latest release has Windows x64 installers. On macOS, build from source; the last macOS download (v0.2.0) is for Apple silicon only and predates scheduled Push. Linux can be built from source but has no release. Release builds are unsigned, so Windows SmartScreen and macOS Gatekeeper warn on first launch.
+The latest release has Windows x64 installers. On macOS, build from source. Linux can be built from source but has no release. The installers are unsigned, so Windows SmartScreen warns on first launch.
 
 ## Features
 
